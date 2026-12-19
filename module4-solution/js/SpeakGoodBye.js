@@ -18,9 +18,8 @@
   // byeSpeaker object instead of being a standalone function.
   // See Lecture 52, part 2
   var byeSpeaker = {};
-  byeSpeaker.name = "Jason";
-  byeSpeaker.speak = function() {
-    console.log(speakWord + " " + byeSpeaker.name);
+  byeSpeaker.speak = function(name) {
+    console.log(speakWord + " " + name);
   }
 
   window.byeSpeaker = byeSpeaker;
