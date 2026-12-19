@@ -62,4 +62,4 @@ WARNING!!! WARNING!!!
       // helloSpeaker.xxxx
     }
   }
-})();
+})(window);
